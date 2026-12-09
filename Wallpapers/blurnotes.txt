@@ -1,0 +1,3 @@
+For manual blur in Photopea:
+- Filter > Blur > Box Blur > 5px
+- Black rectangle over the image with 30% opacity
